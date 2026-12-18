@@ -3114,20 +3114,20 @@ img {
         gap: 24px;
     }
 
-   .option-grid {
-       grid-template-columns: 1fr;
-       width: 90%;
-       margin-left: auto;
-       margin-right: auto;
+    .option-grid {
+    grid-template-columns: 1fr;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-    .training-card,
-    .membership-card,
-    .coach-card {
-        width: 100%;
-        min-width: 0;
-        margin: 0;
-    }
+.training-card,
+.membership-card,
+.coach-card {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+ }
 
 .about-content {
     display: flex;
@@ -3135,13 +3135,37 @@ img {
     gap: 2rem;
 }
 
-   .about-photo img {
+.membership-container {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.schedule-container {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.schedule-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.about-photo img {
     width: 100%;
     height: auto;
     object-fit: contain;
 }
-   
-    .home img {
+
+.home img {
     display: block;
     width: 100%;
     height: auto;
@@ -3162,7 +3186,7 @@ img {
     min-height: 0;
 }
 
-   .home-btn {
+.home-btn {
     right: 16px;
     bottom: 16px;
 }
@@ -3357,4 +3381,3 @@ footer,
         color: #c71a37;
     }
 }
-
