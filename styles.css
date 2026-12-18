@@ -3214,7 +3214,7 @@ img {
     box-sizing: border-box;
 }
 
-   .about-values {
+.about-values {
     width: auto;
     max-width: 100%;
     margin-left: 16px;
@@ -3238,6 +3238,19 @@ img {
     box-sizing: border-box;
 }
 
+.about-hero,
+.training-hero,
+.membership-hero,
+.schedule-hero,
+.coaches-hero,
+.contact-hero {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+
 .about-photo img {
     width: 100%;
     height: auto;
@@ -3251,7 +3264,7 @@ img {
     object-fit: contain;
 }
 
-.about-hero img,.training-hero img,.memberships-hero img,
+.about-hero img,.training-hero img,.membership-hero img,
 .schedule-hero img,.coaches-hero img,.contact-hero img {
     display: block;
     width: 100%;
@@ -3383,7 +3396,6 @@ footer,
     margin-right: 16px;
     box-sizing: border-box;
 }
-
 @media (max-width: 768px) {
     .site-header {
         position: sticky;
