@@ -3159,6 +3159,61 @@ img {
     box-sizing: border-box;
 }
 
+.training-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.coaches-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.membership-intro {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.membership-plans {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.membership-plans .membership-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.membership-faq {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.membership-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
 .about-photo img {
     width: 100%;
     height: auto;
