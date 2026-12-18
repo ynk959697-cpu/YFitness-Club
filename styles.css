@@ -3214,6 +3214,30 @@ img {
     box-sizing: border-box;
 }
 
+   .about-values {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.about-mission {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
+.about-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
+}
+
 .about-photo img {
     width: 100%;
     height: auto;
