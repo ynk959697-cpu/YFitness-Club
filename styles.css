@@ -36,6 +36,29 @@ a {
    margin: 0 auto;
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
 
 /* ==========================
    2. TYPOGRAPHY
@@ -59,7 +82,6 @@ h3 {
 p{
     margin-bottom:1rem;
 }
-
 
 
 /* ==========================
@@ -117,20 +139,43 @@ nav a:hover {
    text-decoration: none;
 }
 
-@media (max-width: 1100px) {
-nav ul {
-gap: 18px;
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    padding: 0 32px;
+    box-sizing: border-box;
 }
 
-nav a {
-    font-size: 1rem;
+.site-header .logo {
+    flex-shrink: 0;
 }
 
-.logo {
-    font-size: 1.7rem;
+.site-header .main-navigation {
+    margin-left: auto;
 }
 
+.site-header .main-navigation ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
+
+.site-header .main-navigation a {
+    white-space: nowrap;
+}
+
+.site-header .menu-toggle {
+    display: none;
+}
+
 
 /* ==========================
    4. HOME PAGE
@@ -424,33 +469,6 @@ transition: color 0.3s ease;
     background: #c71a37;
 }
 
-
-@media (max-width: 700px) {
-
-    .coach-cards {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.5rem;
-    }
-
-    .our-team-title::before,
-    .our-team-title::after {
-        width: 50px;
-    }
-}
-
-@media (max-width: 500px) {
-
-    .coach-cards {
-        grid-template-columns: 1fr;
-        max-width: 350px;
-    }
-
-    .our-team-title::before,
-    .our-team-title::after {
-        width: 30px;
-    }
-}
-
 /*--------------------------------*/
 
 .gallery {
@@ -510,19 +528,6 @@ transition: color 0.3s ease;
 .gallery-item:hover img {
     transform: scale(1.03);
 }
-
-@media (max-width: 600px) {
-
-    .gallery-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-title::before,
-    .gallery-title::after {
-        width: 30px;
-    }
-}
-
 
 /*--------------------------------*/
 
@@ -665,57 +670,6 @@ transition: color 0.3s ease;
     color: #fff;
     font-weight: 400;
 }
-
-@media (max-width: 950px) {
-
-    .pre-footer-container {
-        grid-template-columns: 1.5fr 1fr;
-        gap: 3rem;
-    }
-
-    .hours-column {
-        grid-column: span 2;
-    }
-
-}
-
-
-@media (max-width: 650px) {
-
-    .pre-footer {
-        padding: 4rem 1.5rem;
-    }
-
-    .pre-footer-container {
-        grid-template-columns: 1fr 1fr;
-        gap: 3rem 2rem;
-    }
-
-    .pre-footer-brand {
-        grid-column: span 2;
-        max-width: 450px;
-    }
-
-    .hours-column {
-        grid-column: span 2;
-    }
-
-}
-
-
-@media (max-width: 450px) {
-
-    .pre-footer-container {
-        grid-template-columns: 1fr;
-    }
-
-    .pre-footer-brand,
-    .hours-column {
-        grid-column: auto;
-    }
-
-}
-
 
 
 /* ==========================
@@ -1006,77 +960,14 @@ transition: color 0.3s ease;
     color: #aaa;
 }
 
-@media (max-width: 800px) {
-
-    .about-hero {
-        height: 450px;
-    }
-
-    .about-page-intro,
-    .about-why {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-        margin: 5rem 1.5rem;
-    }
-
-    .about-page-image img,
-    .about-why-image img {
-        height: 400px;
-    }
-
-    .values-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .about-values {
-        margin: 5rem 1.5rem;
-    }
-
-    .about-mission {
-        margin: 5rem 1.5rem;
-    }
-
-    .about-cta {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
+.about-page-intro,
+.about-why {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
 }
-
-
-@media (max-width: 500px) {
-
-    .about-hero {
-        height: 400px;
-    }
-
-    .about-hero-text h1 {
-        font-size: 2.3rem;
-    }
-
-    .about-page-intro,
-    .about-why {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
-    .about-page-image img,
-    .about-why-image img {
-        height: 300px;
-    }
-
-    .about-page-text h2,
-    .about-why-text h2,
-    .about-mission h2 {
-        font-size: 2rem;
-    }
-
-    .about-cta {
-        padding: 3rem 1.5rem;
-    }
-
-}
-
 
 
 /* ==========================
@@ -1236,73 +1127,12 @@ transition: color 0.3s ease;
     margin: 0 auto 2rem;
 }
 
-@media (max-width: 800px) {
-
-    .training-hero {
-        height: 450px;
-    }
-
-    .training-detail {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        margin-bottom: 5rem;
-    }
-
-    .training-detail-reverse .training-detail-image {
-        order: 1;
-    }
-
-    .training-detail-reverse .training-detail-text {
-        order: 2;
-    }
-
-    .training-detail-image img {
-        height: 400px;
-    }
-
-    .training-detail-text h2 {
-        font-size: 2rem;
-    }
-}
-
-
-@media (max-width: 500px) {
-
-    .training-hero {
-        height: 400px;
-    }
-
-    .training-hero-content {
-        width: 85%;
-    }
-
-    .training-hero h1 {
-        font-size: 2rem;
-    }
-
-    .training-hero p {
-        font-size: 0.95rem;
-    }
-
-    .training-title::before,
-    .training-title::after {
-        width: 40px;
-    }
-
-    .training-detail {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
-    .training-detail-image img {
-        height: 300px;
-    }
-
-    .training-cta {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-        padding: 3rem 1.5rem;
-    }
+.training-detail {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
 }
 
 
@@ -1661,62 +1491,13 @@ transition: color 0.3s ease;
     color: #aaa;
 }
 
-@media (max-width: 900px) {
-
-    .membership-plans {
-        grid-template-columns: 1fr;
-        max-width: 600px;
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
-    .membership-included {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
+.membership-included {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
 }
-
-
-@media (max-width: 600px) {
-
-    .membership-hero {
-        height: 400px;
-    }
-
-    .membership-hero-text h1 {
-        font-size: 2.3rem;
-    }
-
-    .membership-intro {
-        margin: 4rem 1.5rem;
-    }
-
-    .membership-included-image img {
-        height: 350px;
-    }
-
-    .membership-included-text h2,
-    .membership-faq h2 {
-        font-size: 2rem;
-    }
-
-    .membership-faq {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-    }
-
-    .membership-cta {
-        margin-left: 1.5rem;
-        margin-right: 1.5rem;
-        padding: 3rem 1.5rem;
-    }
-
-}
-
-
 
 
 /* ==========================
@@ -2056,136 +1837,20 @@ transition: color 0.3s ease;
     transform: translateY(-2px);
 }
 
-@media (max-width: 900px) {
-
-    .schedule-hero {
-        height: 450px;
-    }
-
-    .schedule-hero h1 {
-        font-size: 3rem;
-    }
-
-    .schedule-intro {
-        margin-top: 5rem;
-    }
-
-    .schedule-intro h2 {
-        font-size: 2.3rem;
-    }
-
-    .schedule-section {
-        padding: 0 1rem;
-    }
-
-    .schedule-cta {
-        margin-left: 1rem;
-        margin-right: 1rem;
-    }
+.schedule-container {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
 }
 
-@media (max-width: 600px) {
-
-    .schedule-hero {
-        height: 400px;
-    }
-
-    .schedule-hero-content {
-        width: 85%;
-    }
-
-    .schedule-hero h1 {
-        font-size: 2.2rem;
-    }
-
-    .schedule-hero p {
-        font-size: 0.95rem;
-    }
-
-
-    .schedule-title {
-        gap: 0.7rem;
-    }
-
-    .schedule-title::before,
-    .schedule-title::after {
-        width: 40px;
-    }
-
-
-    .schedule-intro {
-        margin: 4rem auto 3rem;
-
-        padding: 0 1.5rem;
-    }
-
-    .schedule-intro h2 {
-        font-size: 2rem;
-    }
-
-    .schedule-intro p {
-        font-size: 0.95rem;
-    }
-
-    .schedule-intro-title {
-        gap: 0.7rem;
-    }
-
-    .schedule-intro-title::before,
-    .schedule-intro-title::after {
-        width: 40px;
-    }
-
-
-    .schedule-section {
-        padding: 0 1rem;
-
-        margin-bottom: 5rem;
-    }
-
-
-    .schedule-table {
-        min-width: 900px;
-    }
-
-
-    .schedule-table thead th {
-        padding: 1rem 0.7rem;
-
-        font-size: 0.8rem;
-    }
-
-    .schedule-table td,
-    .schedule-table tbody th {
-        padding: 1rem 0.6rem;
-
-        font-size: 0.8rem;
-    }
-
-
-    .schedule-cta {
-        margin: 0 1rem 5rem;
-
-        padding: 3.5rem 1.5rem;
-    }
-
-    .schedule-cta h2 {
-        font-size: 2rem;
-    }
-
-    .schedule-cta p {
-        font-size: 0.95rem;
-    }
-
-    .schedule-cta-title {
-        gap: 0.7rem;
-    }
-
-    .schedule-cta-title::before,
-    .schedule-cta-title::after {
-        width: 35px;
-    }
-
+.schedule-cta {
+    width: auto;
+    max-width: 100%;
+    margin-left: 16px;
+    margin-right: 16px;
+    box-sizing: border-box;
 }
 
 
@@ -2442,138 +2107,6 @@ transition: color 0.3s ease;
     background: #c71a37;
     transform: translateY(-2px);
 }
-
-@media (max-width: 900px) {
-
-    .coaches-hero {
-        height: 450px;
-    }
-
-    .coaches-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .coaches-intro {
-        margin-top: 5rem;
-    }
-
-    .coaches-intro h2 {
-        font-size: 2.3rem;
-    }
-
-    .coaches-section {
-        padding: 0 1rem;
-    }
-
-    .coaches-cta {
-        margin-left: 1rem;
-        margin-right: 1rem;
-    }
-
-}
-
-
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-    .coaches-hero {
-        height: 400px;
-    }
-
-    .coaches-hero-content {
-        width: 85%;
-    }
-
-    .coaches-hero-content h1 {
-        font-size: 2.2rem;
-    }
-
-    .coaches-hero-content p {
-        font-size: 0.95rem;
-    }
-
-
-    .coaches-title {
-        gap: 0.7rem;
-    }
-
-    .coaches-title::before,
-    .coaches-title::after {
-        width: 40px;
-    }
-
-
-    .coaches-intro {
-        margin: 4rem auto 3rem;
-
-        padding: 0 1.5rem;
-    }
-
-    .coaches-intro h2 {
-        font-size: 2rem;
-    }
-
-    .coaches-intro p {
-        font-size: 0.95rem;
-    }
-
-
-    .coaches-intro-title {
-        gap: 0.7rem;
-    }
-
-    .coaches-intro-title::before,
-    .coaches-intro-title::after {
-        width: 40px;
-    }
-
-
-    .coaches-section {
-        margin-bottom: 5rem;
-
-        padding: 0 1rem;
-    }
-
-    .coaches-grid {
-        grid-template-columns: 1fr;
-
-        gap: 2rem;
-    }
-
-
-    .coach-image {
-        height: 400px;
-    }
-
-
-    .coaches-cta {
-        margin: 0 1rem 5rem;
-
-        padding: 3.5rem 1.5rem;
-    }
-
-    .coaches-cta h2 {
-        font-size: 2rem;
-    }
-
-    .coaches-cta p {
-        font-size: 0.95rem;
-    }
-
-
-    .coaches-cta-title {
-        gap: 0.7rem;
-    }
-
-    .coaches-cta-title::before,
-    .coaches-cta-title::after {
-        width: 35px;
-    }
-
-}
-
 
 
 /* ==========================
@@ -2884,6 +2417,656 @@ transition: color 0.3s ease;
     transform: translateY(-2px);
 }
 
+
+/* ==========================
+   11. FOOTER
+   ========================== */
+
+footer{
+    text-align:center;
+    padding:10px;
+    background: rgb(34, 34, 34);
+}
+footer p{
+    color: #fff;
+    margin:0;
+    
+}
+
+
+/* ==========================
+   12. MEDIA QUERIES
+   ========================== */
+
+@media (max-width: 1100px) {
+nav ul {
+gap: 18px;
+}
+
+nav a {
+    font-size: 1rem;
+}
+
+.logo {
+    font-size: 1.7rem;
+}
+
+}
+
+@media (max-width: 768px) {
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 16px;
+        background: #ffffff;
+    }
+
+    .site-header .logo {
+        width: auto;
+        font-size: 1.5rem;
+        text-align: left;
+    }
+
+    .site-header .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        margin-left: auto;
+        padding: 9px;
+        border: none;
+        border-radius: 6px;
+        background: #740518;
+        cursor: pointer;
+    }
+
+    .site-header .menu-toggle span {
+        display: block;
+        width: 24px;
+        height: 3px;
+        border-radius: 2px;
+        background: #ffffff;
+    }
+
+    .site-header .main-navigation {
+        display: none;
+        width: 100%;
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+
+    .site-header .main-navigation.is-open {
+        display: block;
+    }
+
+    .site-header .main-navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+    }
+
+    .site-header .main-navigation li {
+        border-top: 1px solid #eeeeee;
+    }
+
+    .site-header .main-navigation a {
+        display: block;
+        padding: 13px 8px;
+        white-space: normal;
+        color: #111111;
+        text-decoration: none;
+    }
+
+    .site-header .main-navigation a:hover {
+        color: #c71a37;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .coach-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .our-team-title::before,
+    .our-team-title::after {
+        width: 50px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .coach-cards {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .our-team-title::before,
+    .our-team-title::after {
+        width: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-title::before,
+    .gallery-title::after {
+        width: 30px;
+    }
+}
+
+@media (max-width: 950px) {
+
+    .pre-footer-container {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 3rem;
+    }
+
+    .hours-column {
+        grid-column: span 2;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .pre-footer {
+        padding: 4rem 1.5rem;
+    }
+
+    .pre-footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem 2rem;
+    }
+
+    .pre-footer-brand {
+        grid-column: span 2;
+        max-width: 450px;
+    }
+
+    .hours-column {
+        grid-column: span 2;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .pre-footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .pre-footer-brand,
+    .hours-column {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .about-hero {
+        height: 450px;
+    }
+
+    .about-page-intro,
+    .about-why {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        margin: 5rem 1.5rem;
+    }
+
+    .about-page-image img,
+    .about-why-image img {
+        height: 400px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values {
+        margin: 5rem 1.5rem;
+    }
+
+    .about-mission {
+        margin: 5rem 1.5rem;
+    }
+
+    .about-cta {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .about-hero {
+        height: 400px;
+    }
+
+    .about-hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .about-page-intro,
+    .about-why {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .about-page-image img,
+    .about-why-image img {
+        height: 300px;
+    }
+
+    .about-page-text h2,
+    .about-why-text h2,
+    .about-mission h2 {
+        font-size: 2rem;
+    }
+
+    .about-cta {
+        padding: 3rem 1.5rem;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .training-hero {
+        height: 450px;
+    }
+
+    .training-detail {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 5rem;
+    }
+
+    .training-detail-reverse .training-detail-image {
+        order: 1;
+    }
+
+    .training-detail-reverse .training-detail-text {
+        order: 2;
+    }
+
+    .training-detail-image img {
+        height: 400px;
+    }
+
+    .training-detail-text h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .training-hero {
+        height: 400px;
+    }
+
+    .training-hero-content {
+        width: 85%;
+    }
+
+    .training-hero h1 {
+        font-size: 2rem;
+    }
+
+    .training-hero p {
+        font-size: 0.95rem;
+    }
+
+    .training-title::before,
+    .training-title::after {
+        width: 40px;
+    }
+
+    .training-detail {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .training-detail-image img {
+        height: 300px;
+    }
+
+    .training-cta {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+        padding: 3rem 1.5rem;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .membership-plans {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .membership-included {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .membership-hero {
+        height: 400px;
+    }
+
+    .membership-hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .membership-intro {
+        margin: 4rem 1.5rem;
+    }
+
+    .membership-included-image img {
+        height: 350px;
+    }
+
+    .membership-included-text h2,
+    .membership-faq h2 {
+        font-size: 2rem;
+    }
+
+    .membership-faq {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .membership-cta {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+        padding: 3rem 1.5rem;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .schedule-hero {
+        height: 450px;
+    }
+
+    .schedule-hero h1 {
+        font-size: 3rem;
+    }
+
+    .schedule-intro {
+        margin-top: 5rem;
+    }
+
+    .schedule-intro h2 {
+        font-size: 2.3rem;
+    }
+
+    .schedule-section {
+        padding: 0 1rem;
+    }
+
+    .schedule-cta {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .schedule-hero {
+        height: 400px;
+    }
+
+    .schedule-hero-content {
+        width: 85%;
+    }
+
+    .schedule-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .schedule-hero p {
+        font-size: 0.95rem;
+    }
+
+
+    .schedule-title {
+        gap: 0.7rem;
+    }
+
+    .schedule-title::before,
+    .schedule-title::after {
+        width: 40px;
+    }
+
+
+    .schedule-intro {
+        margin: 4rem auto 3rem;
+
+        padding: 0 1.5rem;
+    }
+
+    .schedule-intro h2 {
+        font-size: 2rem;
+    }
+
+    .schedule-intro p {
+        font-size: 0.95rem;
+    }
+
+    .schedule-intro-title {
+        gap: 0.7rem;
+    }
+
+    .schedule-intro-title::before,
+    .schedule-intro-title::after {
+        width: 40px;
+    }
+
+
+    .schedule-section {
+        padding: 0 1rem;
+
+        margin-bottom: 5rem;
+    }
+
+
+    .schedule-table {
+        min-width: 900px;
+    }
+
+
+    .schedule-table thead th {
+        padding: 1rem 0.7rem;
+
+        font-size: 0.8rem;
+    }
+
+    .schedule-table td,
+    .schedule-table tbody th {
+        padding: 1rem 0.6rem;
+
+        font-size: 0.8rem;
+    }
+
+
+    .schedule-cta {
+        margin: 0 1rem 5rem;
+
+        padding: 3.5rem 1.5rem;
+    }
+
+    .schedule-cta h2 {
+        font-size: 2rem;
+    }
+
+    .schedule-cta p {
+        font-size: 0.95rem;
+    }
+
+    .schedule-cta-title {
+        gap: 0.7rem;
+    }
+
+    .schedule-cta-title::before,
+    .schedule-cta-title::after {
+        width: 35px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .coaches-hero {
+        height: 450px;
+    }
+
+    .coaches-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .coaches-intro {
+        margin-top: 5rem;
+    }
+
+    .coaches-intro h2 {
+        font-size: 2.3rem;
+    }
+
+    .coaches-section {
+        padding: 0 1rem;
+    }
+
+    .coaches-cta {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .coaches-hero {
+        height: 400px;
+    }
+
+    .coaches-hero-content {
+        width: 85%;
+    }
+
+    .coaches-hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .coaches-hero-content p {
+        font-size: 0.95rem;
+    }
+
+
+    .coaches-title {
+        gap: 0.7rem;
+    }
+
+    .coaches-title::before,
+    .coaches-title::after {
+        width: 40px;
+    }
+
+
+    .coaches-intro {
+        margin: 4rem auto 3rem;
+
+        padding: 0 1.5rem;
+    }
+
+    .coaches-intro h2 {
+        font-size: 2rem;
+    }
+
+    .coaches-intro p {
+        font-size: 0.95rem;
+    }
+
+
+    .coaches-intro-title {
+        gap: 0.7rem;
+    }
+
+    .coaches-intro-title::before,
+    .coaches-intro-title::after {
+        width: 40px;
+    }
+
+
+    .coaches-section {
+        margin-bottom: 5rem;
+
+        padding: 0 1rem;
+    }
+
+    .coaches-grid {
+        grid-template-columns: 1fr;
+
+        gap: 2rem;
+    }
+
+
+    .coach-image {
+        height: 400px;
+    }
+
+
+    .coaches-cta {
+        margin: 0 1rem 5rem;
+
+        padding: 3.5rem 1.5rem;
+    }
+
+    .coaches-cta h2 {
+        font-size: 2rem;
+    }
+
+    .coaches-cta p {
+        font-size: 0.95rem;
+    }
+
+
+    .coaches-cta-title {
+        gap: 0.7rem;
+    }
+
+    .coaches-cta-title::before,
+    .coaches-cta-title::after {
+        width: 35px;
+    }
+
+}
+
 @media (max-width: 900px) {
     .contact-hero {
         height: 450px;
@@ -3012,53 +3195,6 @@ transition: color 0.3s ease;
     }
 }
 
-
-
-/* ==========================
-   11. FOOTER
-   ========================== */
-
-footer{
-    text-align:center;
-    padding:10px;
-    background: rgb(34, 34, 34);
-}
-footer p{
-    color: #fff;
-    margin:0;
-    
-}
-
-
-
-/* ==========================
-   12. MEDIA QUERIES
-   ========================== */
-
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
-
-html {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: clip;
-    -webkit-text-size-adjust: 100%;
-}
-
-body {
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-}
-
-img {
-    max-width: 100%;
-}
-
-
 @media (max-width: 900px) {
     .training-cards,
     .membership-cards,
@@ -3069,7 +3205,6 @@ img {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
-
 
 @media (max-width: 600px) {
 
@@ -3317,158 +3452,4 @@ footer,
     padding-left: 16px;
     padding-right: 16px;
 }
-}
-
-.site-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    width: 100%;
-    padding: 0 32px;
-    box-sizing: border-box;
-}
-
-.site-header .logo {
-    flex-shrink: 0;
-}
-
-.site-header .main-navigation {
-    margin-left: auto;
-}
-
-.site-header .main-navigation ul {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    flex-wrap: nowrap;
-    gap: 24px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.site-header .main-navigation a {
-    white-space: nowrap;
-}
-
-.site-header .menu-toggle {
-    display: none;
-}
-
-.about-page-intro,
-.about-why {
-    width: auto;
-    max-width: 100%;
-    margin-left: 16px;
-    margin-right: 16px;
-    box-sizing: border-box;
-}
-
-.training-detail {
-    width: auto;
-    max-width: 100%;
-    margin-left: 16px;
-    margin-right: 16px;
-    box-sizing: border-box;
-}
-
-.membership-included {
-    width: auto;
-    max-width: 100%;
-    margin-left: 16px;
-    margin-right: 16px;
-    box-sizing: border-box;
-}
-
-.schedule-container {
-    width: auto;
-    max-width: 100%;
-    margin-left: 16px;
-    margin-right: 16px;
-    box-sizing: border-box;
-}
-
-.schedule-cta {
-    width: auto;
-    max-width: 100%;
-    margin-left: 16px;
-    margin-right: 16px;
-    box-sizing: border-box;
-}
-@media (max-width: 768px) {
-    .site-header {
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        flex-wrap: wrap;
-        gap: 12px;
-        padding: 14px 16px;
-        background: #ffffff;
-    }
-
-    .site-header .logo {
-        width: auto;
-        font-size: 1.5rem;
-        text-align: left;
-    }
-
-    .site-header .menu-toggle {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 5px;
-        width: 44px;
-        height: 44px;
-        margin-left: auto;
-        padding: 9px;
-        border: none;
-        border-radius: 6px;
-        background: #740518;
-        cursor: pointer;
-    }
-
-    .site-header .menu-toggle span {
-        display: block;
-        width: 24px;
-        height: 3px;
-        border-radius: 2px;
-        background: #ffffff;
-    }
-
-    .site-header .main-navigation {
-        display: none;
-        width: 100%;
-        flex-basis: 100%;
-        margin-left: 0;
-    }
-
-    .site-header .main-navigation.is-open {
-        display: block;
-    }
-
-    .site-header .main-navigation ul {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        width: 100%;
-    }
-
-    .site-header .main-navigation li {
-        border-top: 1px solid #eeeeee;
-    }
-
-    .site-header .main-navigation a {
-        display: block;
-        padding: 13px 8px;
-        white-space: normal;
-        color: #111111;
-        text-decoration: none;
-    }
-
-    .site-header .main-navigation a:hover {
-        color: #c71a37;
-    }
 }
