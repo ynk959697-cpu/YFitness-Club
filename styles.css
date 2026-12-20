@@ -200,15 +200,15 @@ nav a:hover {
 
 .about-hero,
 .training-hero,
-.memberships-hero,
+.membership-hero,
 .schedule-hero,
 .coaches-hero,
 .contact-hero {
     position: relative;
-    width: 94%;
-    max-width: 1500px;
+    width: 100%;
+    max-width: 100%;
     height: 620px;
-    margin: 0 auto;
+    margin: 0;
     overflow: hidden;
 }
 
