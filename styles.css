@@ -3495,3 +3495,24 @@ footer,
     }
 
 }
+
+body {
+    background-color: #f3f0f1;
+
+    background-image:
+        radial-gradient(
+            ellipse at 10% 10%,
+            rgba(116, 5, 24, 0.07),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 90% 55%,
+            rgba(116, 5, 24, 0.045),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #f8f6f6,
+            #eee9eb
+        );
+}
