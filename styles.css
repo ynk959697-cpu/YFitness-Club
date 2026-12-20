@@ -3496,23 +3496,44 @@ footer,
 
 }
 
-body {
-    background-color: #f3f0f1;
+/* HOME PAGE - TRAINING OPTIONS BACKGROUND */
 
-    background-image:
+.training-options {
+    padding: 4rem 1.5rem;
+
+    background:
         radial-gradient(
-            ellipse at 10% 10%,
-            rgba(116, 5, 24, 0.07),
-            transparent 35%
-        ),
+            circle,
+            rgba(116, 5, 24, 0.13) 1.5px,
+            transparent 2px
+        ) 0 0 / 24px 24px,
+
         radial-gradient(
-            ellipse at 90% 55%,
-            rgba(116, 5, 24, 0.045),
+            ellipse at 10% 90%,
+            rgba(116, 5, 24, 0.09),
             transparent 40%
         ),
-        linear-gradient(
-            135deg,
-            #f8f6f6,
-            #eee9eb
-        );
+
+        #f3f3f3;
+}
+
+/* HOME PAGE - ABOUT THE CLUB BACKGROUND */
+
+.about-the-club {
+    position: relative;
+    isolation: isolate;
+    padding: 4rem 2rem;
+
+    background:
+        radial-gradient(
+            circle at 95% 10%,
+            rgba(116, 5, 24, 0.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 5% 90%,
+            rgba(116, 5, 24, 0.07),
+            transparent 22%
+        ),
+        #fff;
 }
