@@ -3453,3 +3453,45 @@ footer,
     padding-right: 16px;
 }
 }
+
+
+/* ==========================
+   DESKTOP CONTENT WIDTH FIX
+   ========================== */
+
+@media (min-width: 801px) {
+
+    .about-page-intro,
+    .about-why {
+
+        width: 90%;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .training-detail {
+
+        width: 90%;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .membership-included {
+
+        width: 90%;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .schedule-cta {
+
+        width: 90%;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
